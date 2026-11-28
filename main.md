@@ -1,6 +1,6 @@
 ## Jaime Ramirez-Cuellar
 
-I am a Senior Research Economist at Microsoft Research at Redmond, Washington. I received my Ph.D. in Economics from the University of California, Santa Barbara.
+I work in Science and Economics at Amazon in Seattle, Washington. I received my Ph.D. in Economics from the University of California, Santa Barbara.
 My research interests include Econometrics, Causal Inference, and Labor Economics. 
 
 You can find my C.V. here: [[web]](https://jdramirezc.github.io/cv/cv) or [[PDF]](https://ucsb.app.box.com/file/867460274263?s=ksill3l2h2lq1dso7s0cq7dqj7ds6dva).
