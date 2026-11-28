@@ -22,6 +22,13 @@ Econometrics, Labor Economics
 
 Colombian (US Permanent Resident)
 
+### PUBLICATIONS
+
+[**"At What Level Should One Cluster Standard Errors in Paired and
+Small-Strata Experiments?\"**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3520820) (with Clément de Chaisemartin). Accepted in the *American Economic Journal: Applied Economics*. [(Link here)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3520820)
+
+In clustered and paired experiments, to estimate treatment effects, researchers often regress their outcome on the treatment and pair fixed effects, clustering standard errors at the unit-of-randomization level. We show that even if the treatment has no effect, a 5%-level t-test based on this regression will wrongly conclude that the treatment has an effect up to 16.5% of the time, an error rate much larger than the researcher's 5% target. To achieve their targeted error rate, researchers should instead cluster standard errors at the pair level. Using simulations, we show that similar results apply to clustered experiments with small strata.
+
 ### JOB MARKET PAPER
 
 [**"Testing for Idiosyncratic Treatment Effect Heterogeneity.\"**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3946092) [(Link here)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3946092)
@@ -33,13 +40,6 @@ This paper provides asymptotically valid tests for the null hypothesis of no tre
 [**"The Pandemic Effects on Market Power and Profitability"**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4120819) (with Juan Espinosa-Torres). [(Link here)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4120819) (Submitted)
 
 We explore firm-level markup and profit rates during the COVID-19 pandemic for a panel of 3,611 publicly traded firms in Compustat and find increases for the average firm. We offer conditions to give markups and profit rate forecasts a causal interpretation of what would have happened had the pandemic not happened. Our estimations suggest that had the pandemic not happened, markups would have been 4% and 7% higher than observed in 2020 and 2021, respectively, and profit rates would have been 2.1 and 6.4 percentage points lower. We perform a battery of tests to assess the robustness of our approach. We further show significant heterogeneity in the impact of the pandemic on firms by key firm characteristics and industry. We find that firms with lower than forecasted markups tend to have lower stock-exchange tenure and fewer employees.
-
-### PUBLICATIONS
-
-[**"At What Level Should One Cluster Standard Errors in Paired and
-Small-Strata Experiments?\"**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3520820) (with Clément de Chaisemartin). Accepted in the *American Economic Journal: Applied Economics*. [(Link here)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3520820)
-
-In clustered and paired experiments, to estimate treatment effects, researchers often regress their outcome on the treatment and pair fixed effects, clustering standard errors at the unit-of-randomization level. We show that even if the treatment has no effect, a 5%-level t-test based on this regression will wrongly conclude that the treatment has an effect up to 16.5% of the time, an error rate much larger than the researcher's 5% target. To achieve their targeted error rate, researchers should instead cluster standard errors at the pair level. Using simulations, we show that similar results apply to clustered experiments with small strata.
 
 ### REFERENCES
 
