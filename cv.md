@@ -85,6 +85,9 @@ We explore firm-level markup and profit rates during the COVID-19 pandemic for a
 
 ### RELEVANT EXPERIENCE
 
+**Microsoft Research**, Redmond, WA \
+*Senior Researcher, Office of the Chief Economist*
+
 **University of California**, Santa Barbara, CA \
 *Research Assistant to Professors Richard Startz, Douglas Steigerwald, and Finn Kydland*\
 Projects: Structural Econometrics, Bayesian Econometrics, Regime
