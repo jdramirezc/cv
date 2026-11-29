@@ -136,6 +136,7 @@ Society of Hispanic Economists, European Economic Association, Midwest Economics
 
 ### PROFESSIONAL ACTIVITIES
 
+Referee for: Journal of Econometrics\
 Referee for: Econometrica\
 Referee for: Review of Economics and Statistics\
 Referee for: Microsoft Journal of Applied Research\
