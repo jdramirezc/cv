@@ -2,7 +2,7 @@
 Science and Economics at Amazon\
 Seattle, WA\
 [Email: jrc@econ.ucsb.edu](mailto:jrc@econ.ucsb.edu)\
-[(PDF version available here)](https://ucsb.app.box.com/file/867460274263?s=ksill3l2h2lq1dso7s0cq7dqj7ds6dva)
+[(PDF version available here)](https://drive.google.com/file/d/1EjxsIHBW0X-z-LfwIxif11GFbwdQeECy/view?usp=sharing)
 
 ### EDUCATION
 
