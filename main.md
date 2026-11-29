@@ -1,6 +1,6 @@
 ## Jaime Ramirez-Cuellar
 
-I work in Science and Economics at Amazon in Seattle, Washington. I received my Ph.D. in Economics from the University of California, Santa Barbara.
+I work in Science and Economics at Amazon in Seattle, Washington. Before joining Amazon, I worked as a Senior Researcher at Microsoft. I received my Ph.D. in Economics from the University of California, Santa Barbara. 
 My research interests include Econometrics, Causal Inference, and Labor Economics. 
 
 You can find my C.V. here: [[web]](https://jdramirezc.github.io/cv/cv) or [[PDF]](https://drive.google.com/file/d/1EjxsIHBW0X-z-LfwIxif11GFbwdQeECy/view?usp=sharing).
